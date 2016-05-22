@@ -68,3 +68,7 @@ Then, install it by `sudo dpkg -i shadowsocks-qt5-<VER_ARCH_ETC>.deb`.
 Please follow instructions on [compiling](Compiling) page to build it from source.
 
 If you're maintaining other distributions' repository for `ss-qt5`, please open an issue to ask for adding it to this wiki page.
+
+# Mac OS X
+
+Please follow instructions on [compiling](Compiling) page to build it from source.
