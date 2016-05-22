@@ -2,7 +2,7 @@
 
 Requires Windows XP or higher
 
-1. Download latest prebuilt binaries from [Amazon Clouddrive](https://www.amazon.com/clouddrive/share/zuTHXXH3DnLiRkbrqUXZPmKOGxddvGVmBgCLbfmqrxm?ref_=cd_ph_share_link_copy).
+1. Download latest prebuilt binaries from [Releases](https://github.com/shadowsocks/shadowsocks-qt5/releases).
 2. Unpack it.
 3. Execute `ss-qt5.exe`
 
@@ -10,7 +10,7 @@ Requires Windows XP or higher
 
 ## Fedora/Red Hat Enterprise Linux
 
-The Copr builds RPMs for Fedora 21, 22, 23 and RHEL 7. If you're using other RHEL-based distributions such as CentOS and Scientific Linux, you can just use the EPEL repo in Copr (also, please ensure you've already enabled [EPEL](https://fedoraproject.org/wiki/EPEL) repository).
+The Copr builds RPMs for Fedora 22, 23 and RHEL 7. If you're using other RHEL-based distributions such as CentOS and Scientific Linux, you can just use the EPEL repo in Copr (also, please ensure you've already enabled [EPEL](https://fedoraproject.org/wiki/EPEL) repository).
 
 You can enable the repo via `dnf`:
 
