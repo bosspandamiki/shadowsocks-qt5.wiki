@@ -6,7 +6,7 @@ Requires Windows XP or higher
 2. Unpack it.
 3. Execute `ss-qt5.exe`
 
-# Linux
+# GNU/Linux
 
 ## Fedora/Red Hat Enterprise Linux
 
