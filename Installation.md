@@ -57,7 +57,8 @@ Then, install it by `sudo dpkg -i shadowsocks-qt5-<VER_ARCH_ETC>.deb`.
 
 ## Arch
 
-[AUR](https://aur.archlinux.org/packages/shadowsocks-qt5/) maintained by ykelvis
+- [AUR](https://aur.archlinux.org/packages/shadowsocks-qt5/) maintained by ykelvis
+- [Arch Linux Chinese Community Repository](https://github.com/archlinuxcn/repo)
 
 ## Gentoo
 
