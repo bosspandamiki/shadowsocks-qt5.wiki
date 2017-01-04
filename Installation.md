@@ -1,6 +1,6 @@
 # Windows
 
-Requires Windows XP or higher
+Requires 64-bit Windows.
 
 1. Download latest prebuilt binaries from [Releases](https://github.com/shadowsocks/shadowsocks-qt5/releases).
 2. Unpack it.
@@ -10,7 +10,7 @@ Requires Windows XP or higher
 
 ## Fedora/Red Hat Enterprise Linux
 
-The Copr builds RPMs for Fedora 22, 23, 24 and RHEL 7. If you're using other RHEL-based distributions such as CentOS and Scientific Linux, you can just use the EPEL repo in Copr (also, please ensure you've already enabled [EPEL](https://fedoraproject.org/wiki/EPEL) repository).
+The Copr builds RPMs for latest Fedora and RHEL 7. If you're using other RHEL-based distributions such as CentOS and Scientific Linux, you can just use the EPEL repo in Copr (also, please ensure you've already enabled [EPEL](https://fedoraproject.org/wiki/EPEL) repository).
 
 You can enable the repo via `dnf`:
 
@@ -57,8 +57,7 @@ Then, install it by `sudo dpkg -i shadowsocks-qt5-<VER_ARCH_ETC>.deb`.
 
 ## Arch
 
-- [AUR](https://aur.archlinux.org/packages/shadowsocks-qt5/) maintained by ykelvis
-- [Arch Linux Chinese Community Repository](https://github.com/archlinuxcn/repo)
+[Community](https://www.archlinux.org/packages/community/x86_64/shadowsocks-qt5/)
 
 ## Gentoo
 
