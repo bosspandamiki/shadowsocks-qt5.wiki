@@ -25,6 +25,29 @@ make install
 
 Check [libQtShadowsocks Building on macOS](https://github.com/shadowsocks/libQtShadowsocks/wiki/Compiling#building-on-macos) page before you proceed.
 
+
+#### Requirements ####
+
+- Xcode & Command Line Tools
+- [Homebrew](https://brew.sh/)
+
+#### Dependencies ####
+
+```
+brew update
+brew install libqrencode zbar
+```
+
+#### Installation ####
+
+```
+qmake INSTALL_PREFIX=/usr/local
+make
+make install
+```
+
+To create an Xcode project, use `qmake -spec macx-xcode`
+
 <img width="1392" alt="qt-build-environment" src="https://cloud.githubusercontent.com/assets/1730504/23048322/fba766d8-f4ef-11e6-962f-5496b011be06.png">
 
 After install dependencies mentioned in Wiki, you need to setup build environment as following:
@@ -87,28 +110,6 @@ lrwxr-xr-x  1 hzxie  admin  40 Feb 16 20:34 /usr/local/lib/libPng.dylib -> ../Ce
 ➜  rm /usr/local/lib/libPng.dylib
 ➜  ln -s /System/Library/Frameworks/ImageIO.framework/Resources/libPng.dylib /usr/local/lib/libPng.dylib
 ```
-
-#### Requirements ####
-
-- Xcode & Command Line Tools
-- [Homebrew](https://brew.sh/)
-
-#### Dependencies ####
-
-```
-brew update
-brew install libqrencode zbar
-```
-
-#### Installation ####
-
-```
-qmake INSTALL_PREFIX=/usr/local
-make
-make install
-```
-
-To create an Xcode project, use `qmake -spec macx-xcode`
 
 ## Additional Arguments for `qmake`
 |Arguments|Usage|Default Value|
