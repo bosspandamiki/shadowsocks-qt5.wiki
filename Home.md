@@ -12,7 +12,4 @@ Howtos
 - [Compile](wiki/Compiling)
 - [Install](wiki/Installation)
 
-Other information
-- [Third-party libraries used in Windows pre-built binaries](wiki/Third-Party-Libraries)
-
 File an issue if there are any modifications needed.
