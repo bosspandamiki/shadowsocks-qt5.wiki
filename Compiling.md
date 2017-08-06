@@ -5,7 +5,6 @@ Make sure you've installed all dependent **development** packages (with `-dev` o
 - `qt5-qtbase-gui` >= 5.2 (`qtbase5` in Debian/Ubuntu)
 - `qrencode` (`libqrencode` in Debian/Ubuntu)
 - `libQtShadowsocks` >= 1.10.0 (`libqtshadowsocks` in Debian/Ubuntu. **DON'T** use the trunk code)
-- `botan` >= 1.10 (`libbotan1.10` in Debian/Ubuntu)
 - `zbar` (`libzbar0` in Debian/Ubuntu)
 - `libappindicator` (`libappindicator1` in Debian/Ubuntu)
 
@@ -16,9 +15,10 @@ Check [libQtShadowsocks Compiling wiki](https://github.com/shadowsocks/libQtShad
 ### GNU/Linux
 
 ```
-qmake INSTALL_PREFIX=/usr
-make
-make install
+mkdir build && cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr
+make -j4
+sudo make install
 ```
 
 ### macOS
@@ -41,7 +41,8 @@ brew install libqrencode zbar
 #### Installation ####
 
 ```
-qmake INSTALL_PREFIX=/usr/local
+mkdir build && cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr/local
 make
 make install
 ```
@@ -110,9 +111,3 @@ lrwxr-xr-x  1 hzxie  admin  40 Feb 16 20:34 /usr/local/lib/libPng.dylib -> ../Ce
 ➜  rm /usr/local/lib/libPng.dylib
 ➜  ln -s /System/Library/Frameworks/ImageIO.framework/Resources/libPng.dylib /usr/local/lib/libPng.dylib
 ```
-
-## Additional Arguments for `qmake`
-|Arguments|Usage|Default Value|
-|---------|------|-------|
-|INSTALL_PREFIX="/usr"|Specify the installation prefix directory|/usr|
-|BOTAN_VER="1.10"|Specify the `botan` library version|1.10|
