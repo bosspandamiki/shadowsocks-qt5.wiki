@@ -1,7 +1,8 @@
-## Dependencies
+## Build Dependencies
 
 Make sure you've installed all dependent **development** packages (with `-dev` or `-devel`).
 
+- `cmake` >= 3.1.0
 - `qt5-qtbase-gui` >= 5.2 (`qtbase5` in Debian/Ubuntu)
 - `qrencode` (`libqrencode` in Debian/Ubuntu)
 - `libQtShadowsocks` >= 1.10.0 (`libqtshadowsocks` in Debian/Ubuntu. **DON'T** use the trunk code)
