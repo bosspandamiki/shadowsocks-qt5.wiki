@@ -65,6 +65,19 @@ Then, install it by `sudo dpkg -i shadowsocks-qt5-<VER_ARCH_ETC>.deb`.
 
 ## Other distributions
 
+### AppImage
+
+For all modern 64-bit PC Linux distributions (newer than Debian Jessie), you can download the latest [AppImage](http://appimage.org/) file from [Releases](https://github.com/shadowsocks/shadowsocks-qt5/releases) page. Then
+
+```bash
+chmod a+x Shadowsocks-Qt5-x86_64.AppImage
+./Shadowsocks-Qt5-x86_64.AppImage
+```
+
+That is it! About AppImage, you can read their [documentation here](https://github.com/AppImage/AppImageKit/blob/appimagetool/master/README.md).
+
+### Building from Source
+
 Please follow instructions on [compiling](Compiling) page to build it from source.
 
 If you're maintaining other distributions' repository for `ss-qt5`, please open an issue to ask for adding it to this wiki page.
